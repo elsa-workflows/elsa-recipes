@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "recipeSha256": "sha256:967225646e40f86d8954535fc2208a115222e7a68d4847e15785c6526fc0029a",
+  "targets": [
+    {
+      "name": "server-amd64",
+      "platform": "linux/amd64",
+      "baseImage": "docker.io/elsaworkflows/elsa-essentials-host@sha256:ea5a2a430462ae34c1f1e867ecbc0d513844d1f01baaf7abb5ea53d4a56ae379",
+      "contextSha256": "sha256:f71521c02afb41022403da717b335c94f73ddd0b792b582c2341a8047c269d97",
+      "packages": []
+    },
+    {
+      "name": "server-arm64",
+      "platform": "linux/arm64",
+      "baseImage": "docker.io/elsaworkflows/elsa-essentials-host@sha256:ea5a2a430462ae34c1f1e867ecbc0d513844d1f01baaf7abb5ea53d4a56ae379",
+      "contextSha256": "sha256:f71521c02afb41022403da717b335c94f73ddd0b792b582c2341a8047c269d97",
+      "packages": []
+    },
+    {
+      "name": "studio-amd64",
+      "platform": "linux/amd64",
+      "baseImage": "docker.io/elsaworkflows/elsa-studio@sha256:57e9ae88efc231e7aec30e908252417d9b1a0c8572b4efa991794f4b596dccb3",
+      "contextSha256": "sha256:210816ba777410cd79bc2997917af79f07e21f65b0b468833303c01d7697dbea",
+      "packages": []
+    },
+    {
+      "name": "studio-arm64",
+      "platform": "linux/arm64",
+      "baseImage": "docker.io/elsaworkflows/elsa-studio@sha256:57e9ae88efc231e7aec30e908252417d9b1a0c8572b4efa991794f4b596dccb3",
+      "contextSha256": "sha256:210816ba777410cd79bc2997917af79f07e21f65b0b468833303c01d7697dbea",
+      "packages": []
+    }
+  ]
+}
