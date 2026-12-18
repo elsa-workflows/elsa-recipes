@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "recipeSha256": "sha256:3b4b6e5dccf4cbb2308f35bbec378e649c164b7af35bf2f6859b4658e7aaf396",
+  "targets": [
+    {
+      "name": "greeting-arm64",
+      "platform": "linux/arm64",
+      "baseImage": "docker.io/library/alpine@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f",
+      "contextSha256": "sha256:ef2c40ccb1fd015ef4ee7508e5cf9b4200015bb1150340c2e0a554e422bbee49",
+      "packages": []
+    },
+    {
+      "name": "greeting-amd64",
+      "platform": "linux/amd64",
+      "baseImage": "docker.io/library/alpine@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f",
+      "contextSha256": "sha256:ef2c40ccb1fd015ef4ee7508e5cf9b4200015bb1150340c2e0a554e422bbee49",
+      "packages": []
+    }
+  ]
+}

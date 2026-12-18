@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "repository": "https://github.com/elsa-workflows/elsa-foundation",
+    "revision": "964c4c4e15a36ffce7c1f2c72e51cd0f6f906ed6"
+  },
+  "targets": [
+    {
+      "name": "server-amd64",
+      "platform": "linux/amd64",
+      "baseImage": "docker.io/elsaworkflows/elsa-essentials-host@sha256:ea5a2a430462ae34c1f1e867ecbc0d513844d1f01baaf7abb5ea53d4a56ae379",
+      "context": "context/server"
+    },
+    {
+      "name": "server-arm64",
+      "platform": "linux/arm64",
+      "baseImage": "docker.io/elsaworkflows/elsa-essentials-host@sha256:ea5a2a430462ae34c1f1e867ecbc0d513844d1f01baaf7abb5ea53d4a56ae379",
+      "context": "context/server"
+    },
+    {
+      "name": "studio-amd64",
+      "platform": "linux/amd64",
+      "baseImage": "docker.io/elsaworkflows/elsa-studio@sha256:57e9ae88efc231e7aec30e908252417d9b1a0c8572b4efa991794f4b596dccb3",
+      "context": "context/studio"
+    },
+    {
+      "name": "studio-arm64",
+      "platform": "linux/arm64",
+      "baseImage": "docker.io/elsaworkflows/elsa-studio@sha256:57e9ae88efc231e7aec30e908252417d9b1a0c8572b4efa991794f4b596dccb3",
+      "context": "context/studio"
+    }
+  ]
+}

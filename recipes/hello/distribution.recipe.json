@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "repository": "https://github.com/valence-works/rivetline",
+    "revision": "929b8230bd073c343dd4b07ce18ef14e405d0d4e"
+  },
+  "targets": [
+    {
+      "name": "greeting-arm64",
+      "platform": "linux/arm64",
+      "baseImage": "docker.io/library/alpine@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f",
+      "context": "context"
+    },
+    {
+      "name": "greeting-amd64",
+      "platform": "linux/amd64",
+      "baseImage": "docker.io/library/alpine@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f",
+      "context": "context"
+    }
+  ]
+}
