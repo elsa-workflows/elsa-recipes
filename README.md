@@ -4,11 +4,11 @@ Build versioned Elsa container images from recipes in Git using the Rivetline .N
 
 | Recipe | Images | What it builds |
 | --- | --- | --- |
-| [Hello](recipes/hello) | Greeting | A small Alpine image for checking tool restore, OCI export and registry publication. Running it prints the greeting. |
+| [Hello](recipes/hello) | Greeting | A small Alpine image for checking tool restore, OCI export and registry publication. Read the baked greeting with `cat /proof.txt` inside the container. |
 | [Core](recipes/core) | Server, Studio | The upstream Core shell composition with SQLite and the matching Studio. This reference recipe applies the Core configuration to the published Essentials images and carries their baked package inventory. |
 | [Essentials](recipes/essentials) | Server, Studio | The published Essentials composition and matching Studio, with the original runtime configuration. |
 
-Each image is available for Linux AMD64 and ARM64. Core and Essentials use the published [Essentials host preview](https://hub.docker.com/r/elsaworkflows/elsa-essentials-host/tags?name=4.0.0-preview.3397) and [Studio preview](https://hub.docker.com/r/elsaworkflows/elsa-studio/tags?name=4.0.0-preview.861) from the same [Elsa Foundation revision](https://github.com/elsa-workflows/elsa-foundation/tree/964c4c4e15a36ffce7c1f2c72e51cd0f6f906ed6/docker/profiles). The [Foundation profile docs](https://github.com/elsa-workflows/elsa-foundation/tree/964c4c4e15a36ffce7c1f2c72e51cd0f6f906ed6/docker/profiles) describe the stock profiles and their deployment settings.
+The workflow builds each image for Linux AMD64 and ARM64. Core and Essentials use the published [Essentials host preview](https://hub.docker.com/r/elsaworkflows/elsa-essentials-host/tags?name=4.0.0-preview.3397) and [Studio preview](https://hub.docker.com/r/elsaworkflows/elsa-studio/tags?name=4.0.0-preview.861) from the same [Elsa Foundation revision](https://github.com/elsa-workflows/elsa-foundation/tree/964c4c4e15a36ffce7c1f2c72e51cd0f6f906ed6/docker/profiles). The [Foundation profile docs](https://github.com/elsa-workflows/elsa-foundation/tree/964c4c4e15a36ffce7c1f2c72e51cd0f6f906ed6/docker/profiles) describe the stock profiles and their deployment settings.
 
 ## Build locally
 
