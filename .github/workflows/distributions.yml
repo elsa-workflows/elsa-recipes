@@ -75,7 +75,7 @@ jobs:
           printf '%s\n' '{"auths":{"https://index.docker.io/v1/":{}}}' > "$DOCKER_CONFIG/config.json"
           printf '%s' "$DOCKERHUB_TOKEN" | docker login --username "$DOCKERHUB_USERNAME" --password-stdin
           tag="sha-${GITHUB_SHA:0:12}-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
-          bash ci/publish.sh "$RECIPE" "$RUNNER_TEMP/distribution" docker.io/elsaworkflows/elsa-recipes "$tag" \
+          bash ci/publish.sh "$RECIPE" "$RUNNER_TEMP/distribution" docker.io/elsaworkflows/elsa-recipe-images "$tag" \
             | tee "$RUNNER_TEMP/published-images.tsv"
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
