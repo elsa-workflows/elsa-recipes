@@ -1,0 +1,84 @@
+{
+  "CShells": {
+    "Shells": {
+      "default": {
+        "Name": "default",
+        "Features": {
+          "Primitives": {},
+          "Serialization": {},
+          "Mediator": {},
+          "MemoryCache": {},
+          "Events": {},
+          "Tasks": {},
+          "FileSystemDistributedLocking": {},
+          "Expressions": {},
+          "ApiCapabilities": {},
+          "ActivitiesPrimitives": {},
+          "ActivitiesSequence": {},
+          "ActivitiesFlowchart": {},
+          "ActivitiesControlFlow": {},
+          "ActivitiesRuntimeHosting": {},
+          "ActivitiesGraphRuntimeHosting": {},
+          "ActivitiesGraphDesign": {},
+          "ActivitiesDesignApi": {},
+          "ActivitiesDesignEntityFrameworkCore": {},
+          "ActivitiesDesignReconciliation": {},
+          "ClrActivityReconciliation": {
+            "Options": {
+              "FolderPath": "/app/profile-activities"
+            }
+          },
+          "WorkflowsDesignApi": {},
+          "WorkflowsDesignEntityFrameworkCore": {
+            "WorkflowTemplatesEnabled": false
+          },
+          "WorkflowDesignValidations": {},
+          "WorkflowsPublishing": {},
+          "WorkflowsPublishingApi": {},
+          "WorkflowsPublishingEntityFrameworkCore": {},
+          "WorkflowsRuntimeKernelOptionalHttpHosting": {
+            "Provider": "SQLite",
+            "SqlitePath": "/app/data/elsa-kernel.db",
+            "Tenant": "default",
+            "PreparedStandaloneStarts": true
+          },
+          "WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence": {},
+          "WorkflowsRuntimePublicationEntityFrameworkCorePersistence": {},
+          "WorkflowsRuntimeTestScopeEntityFrameworkCorePersistence": {},
+          "StandaloneTriggersApi": {},
+          "StandaloneEventTriggerAuthoring": false,
+          "FoundationIdentityAbstractions": {},
+          "FoundationIdentityApi": {},
+          "FoundationIdentityOpenIddict": {
+            "IsDevelopmentOrDemo": false,
+            "Issuer": "https://elsa-identity.local/",
+            "ConnectionString": "Data Source=/app/data/identity.db"
+          },
+          "FoundationIdentityAspNetCoreIdentity": {
+            "IsDefault": true
+          },
+          "FoundationIdentityAspNetCoreIdentityEntityFrameworkCore": {
+            "SeedAdminUserName": "admin"
+          },
+          "IdentityIamEntityFrameworkCore": {},
+          "StandaloneHttpTriggerAuthoring": false,
+          "StandaloneScheduleTriggerAuthoring": {},
+          "PreparedStandaloneScheduleTriggers": {},
+          "ExpressionsApi": {},
+          "JavaScriptExpressions": {},
+          "JavaScriptJintEngine": {},
+          "ActivitiesScripting": {},
+          "JavaScriptActivities": {},
+          "JavaScriptWorkflowsDesign": {},
+          "JavaScriptEndpoints": {},
+          "KernelActivitiesScheduling": {}
+        },
+        "Configuration": {
+          "WebRouting": {
+            "Path": ""
+          }
+        }
+      }
+    }
+  }
+}

@@ -40,6 +40,45 @@ jobs:
           compression-level: 0
           retention-days: 7
 
+  foundation-example:
+    name: Build Foundation Core + Scheduling
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: global.json
+
+      - name: Build both images for Linux AMD64 and ARM64
+        run: |
+          set -euo pipefail
+          output="$RUNNER_TEMP/foundation-example"
+          bash ci/build.sh foundation-core-scheduling "$output"
+          for target in backend-amd64 backend-arm64 studio-amd64 studio-arm64; do
+            test -s "$output/$target.oci.tar"
+          done
+          jq -er '
+            .targets
+            | if (map(.name) | sort) == ["backend-amd64", "backend-arm64", "studio-amd64", "studio-arm64"]
+              then .[] | [.name, .platform, .imageManifestDigest] | @tsv
+              else error("Expected both Foundation images on both platforms")
+              end
+          ' "$output/build-receipt.json"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: foundation-core-scheduling-build-evidence
+          path: |
+            ${{ runner.temp }}/foundation-example/build-receipt.json
+            ${{ runner.temp }}/foundation-example/distribution.lock.json
+            ${{ runner.temp }}/foundation-example/repository-commit.txt
+          if-no-files-found: error
+          retention-days: 7
+
   publish:
     name: Publish ${{ matrix.recipe }} to Docker Hub
     if: github.repository == 'elsa-workflows/elsa-recipes' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.DOCKERHUB_USERNAME != ''

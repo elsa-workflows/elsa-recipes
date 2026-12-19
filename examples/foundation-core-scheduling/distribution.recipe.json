@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "repository": "https://github.com/elsa-workflows/elsa-foundation",
+    "revision": "964c4c4e15a36ffce7c1f2c72e51cd0f6f906ed6"
+  },
+  "targets": [
+    {
+      "name": "backend",
+      "platform": "linux/arm64",
+      "baseImage": "docker.io/elsaworkflows/elsa-foundation-host@sha256:ee76cc5d39274a05951f27869e5a05efef380b20e667e2bb604e822e99e575af",
+      "context": "backend",
+      "packageFeed": "archives/backend",
+      "packageInventory": "inputs/backend.nuplane.lock.json",
+      "allowPrerelease": true
+    },
+    {
+      "name": "studio",
+      "platform": "linux/arm64",
+      "baseImage": "docker.io/elsaworkflows/elsa-studio-foundation@sha256:15ae3dd1d2029883b9be0a5c4b276a6de2736266f888ee34e64ac545756b6565",
+      "context": "studio",
+      "packageFeed": "archives/studio",
+      "packageInventory": "inputs/studio.nuplane.lock.json",
+      "allowPrerelease": true
+    }
+  ]
+}

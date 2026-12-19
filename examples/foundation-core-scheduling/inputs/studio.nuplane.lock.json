@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "2.0",
+  "generatedAt": "1970-01-01T00:00:00Z",
+  "packages": [
+    {
+      "id": "Elsa.Studio.ExpressionEditors.JavaScript",
+      "version": "4.0.0-preview.861",
+      "feed": "elsa-4-preview",
+      "hash": "sha512:eHVqO4TrbPsHMTi1e+ApBXDN5yk/Y24HiKCnWFmm89auwVVAXctfQCx6bdVHYdXPgMoCJ/jrupM+McGW/kOAlg==",
+      "timestamp": "1970-01-01T00:00:00Z"
+    },
+    {
+      "id": "Elsa.Studio.Workflows",
+      "version": "4.0.0-preview.861",
+      "feed": "elsa-4-preview",
+      "hash": "sha512:O/rqIVEAxlUw4uJTNpNxeMoQrKlPBjRXXDfyj9YlNbeTDZgTi+xkIx4lYZgBBzkU34Pz9UeKhgf0QltAKnx6og==",
+      "timestamp": "1970-01-01T00:00:00Z"
+    }
+  ]
+}

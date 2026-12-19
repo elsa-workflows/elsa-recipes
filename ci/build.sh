@@ -13,6 +13,14 @@ output=$(cd "$2" && pwd -P)
 cd "$(dirname "$0")/.."
 commit=$(git rev-parse HEAD)
 recipe_dir="recipes/$recipe"
+recipe_name=distribution
+if [[ $recipe == foundation-core-scheduling ]]; then
+    recipe_dir="examples/$recipe"
+    recipe_name=distribution.multi-platform
+    python3 "$recipe_dir/prepare.py"
+fi
+recipe_file="$recipe_dir/$recipe_name.recipe.json"
+lock_file="$recipe_dir/$recipe_name.lock.json"
 scratch=$(mktemp -d "${TMPDIR:-/tmp}/elsa-recipe.XXXXXX")
 scratch=$(cd "$scratch" && pwd -P)
 builder_created=false
@@ -49,11 +57,11 @@ if [[ -z ${BUILDX_BUILDER:-} ]]; then
 fi
 
 if [[ ${3:-} == --resolve ]]; then
-    dotnet tool run rivetline -- build --recipe "$recipe_dir/distribution.recipe.json" --output "$output"
+    dotnet tool run rivetline -- build --recipe "$recipe_file" --output "$output"
 else
-    dotnet tool run rivetline -- build --recipe "$recipe_dir/distribution.recipe.json" \
-        --lock "$recipe_dir/distribution.lock.json" --locked --output "$output"
-    cp "$recipe_dir/distribution.lock.json" "$output/distribution.lock.json"
+    dotnet tool run rivetline -- build --recipe "$recipe_file" \
+        --lock "$lock_file" --locked --output "$output"
+    cp "$lock_file" "$output/distribution.lock.json"
 fi
 test -s "$output/build-receipt.json"
 printf '%s\n' "$commit" > "$output/repository-commit.txt"
