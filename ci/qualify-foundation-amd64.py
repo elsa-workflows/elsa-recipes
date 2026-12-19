@@ -21,7 +21,14 @@ from uuid import uuid4
 CANDIDATE = "abc6cc541821a2366c6a0e9e1f3507c13d849e34"
 FOUNDATION = "964c4c4e15a36ffce7c1f2c72e51cd0f6f906ed6"
 ARCHITECTURE = "linux/amd64"
-MODULES = ["Elsa.Studio.ExpressionEditors.JavaScript", "Elsa.Studio.Workflows"]
+# Studio Foundation supplies Backends and Feature Management. The recipe
+# adds JavaScript and Workflows, while pinning two package archives.
+MODULES = [
+    "Elsa.Studio.Backends",
+    "Elsa.Studio.ExpressionEditors.JavaScript",
+    "Elsa.Studio.FeatureManagement",
+    "Elsa.Studio.Workflows",
+]
 
 
 def require(condition, message):
