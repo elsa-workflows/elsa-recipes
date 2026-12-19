@@ -42,6 +42,8 @@ Use [distribution.multi-platform.recipe.json](distribution.multi-platform.recipe
 
 Both recipes passed local locked replay with .NET SDK `10.0.404` and BuildKit `v0.35.1`. On ARM64 the Backend started offline, completed a JavaScript workflow, delivered a standalone recurring start and completed both an immediate Timer test and two authored Timer executions. Studio served HTTP 200 and its runtime asset with the two intended modules. AMD64 validation covered OCI export and verification.
 
+The **Build Foundation Core + Scheduling** GitHub Actions job builds all four targets from the checked-in lock and uploads the receipt and lock. Run the same build locally with `bash ci/build.sh foundation-core-scheduling /path/to/empty-output`.
+
 ## Package and capability provenance
 
 The Backend inventory is the Core subset of the matching Elsa profile's published NuGet closure plus `Elsa.Activities.Scheduling` at `4.0.33-preview`. Studio pins two packages from the corresponding Studio release. NuGet restore resolved 220 packages for the Backend verification graph, including host and dependency packages, and two for Studio. The example selects the 157 Backend and two Studio archives needed by its baked inventories. The example pins the patched NuGet.org `System.Security.Cryptography.Pkcs` and `System.Security.Cryptography.Xml` packages at `10.0.16`. Both verification restores passed with warnings treated as errors, and the selected archive bytes matched the inventory hashes. [Matching Foundation build](https://github.com/elsa-workflows/elsa-foundation/actions/runs/50003900634) · [Matching Studio build](https://github.com/elsa-workflows/elsa-foundation/actions/runs/50009240279)
