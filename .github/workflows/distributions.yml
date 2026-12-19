@@ -5,6 +5,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      qualify_foundation_amd64:
+        description: Run the pinned Foundation Core + Scheduling pair on native AMD64
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -12,6 +17,7 @@ permissions:
 jobs:
   build:
     name: Build ${{ matrix.recipe }}
+    if: inputs.qualify_foundation_amd64 != true
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     strategy:
@@ -42,6 +48,7 @@ jobs:
 
   foundation-example:
     name: Build Foundation Core + Scheduling
+    if: inputs.qualify_foundation_amd64 != true
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -122,3 +129,62 @@ jobs:
           name: published-images-${{ matrix.recipe }}
           path: ${{ runner.temp }}/published-images.tsv
           if-no-files-found: error
+
+
+  qualify-foundation-amd64:
+    name: Qualify Foundation Core + Scheduling on native AMD64
+    if: github.event_name == 'workflow_dispatch' && inputs.qualify_foundation_amd64
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: abc6cc541821a2366c6a0e9e1f3507c13d849e34
+          path: candidate
+          persist-credentials: false
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: elsa-workflows/elsa-foundation
+          ref: 964c4c4e15a36ffce7c1f2c72e51cd0f6f906ed6
+          path: foundation
+          sparse-checkout: |
+            tools/contributor-pair-proof
+            tools/docker-profiles
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: candidate/global.json
+
+      - name: Replay merged recipe and lock
+        working-directory: candidate
+        run: |
+          set -euo pipefail
+          test "$(uname -ms)" = "Linux x86_64"
+          test "$(docker version --format '{{.Server.Os}}/{{.Server.Arch}}')" = linux/amd64
+          test "$(git rev-parse HEAD)" = abc6cc541821a2366c6a0e9e1f3507c13d849e34
+          umask 022
+          bash ci/build.sh foundation-core-scheduling "$RUNNER_TEMP/locked"
+
+      - name: Run the AMD64 pair together without network egress
+        run: |
+          set -euo pipefail
+          npm ci --prefix foundation/tools/contributor-pair-proof --ignore-scripts --no-audit --no-fund
+          python3 ci/qualify-foundation-amd64.py candidate foundation "$RUNNER_TEMP/locked" "$RUNNER_TEMP/qualification"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: foundation-amd64-runtime-evidence
+          path: |
+            ${{ runner.temp }}/locked/build-receipt.json
+            ${{ runner.temp }}/locked/distribution.lock.json
+            ${{ runner.temp }}/locked/repository-commit.txt
+            ${{ runner.temp }}/qualification/
+          if-no-files-found: warn
+          retention-days: 7
