@@ -256,11 +256,24 @@ def qualify(candidate, foundation, build, evidence):
         volume = docker("volume", "create", "rivetline-core-data-" + nonce)
         stack.callback(cleanup, "volume", "rm", volume)
 
+        tls = temporary / "tls"
+        tls.mkdir()
+        certificate, key = tls / "cert.pem", tls / "key.pem"
+        subprocess.run(["openssl", "req", "-x509", "-newkey", "rsa:2048", "-nodes", "-days", "1",
+                        "-subj", "/CN=127.0.0.1", "-addext", "subjectAltName=IP:127.0.0.1",
+                        "-out", certificate, "-keyout", key], capture_output=True, check=True)
+        # Match the upstream smoke's HTTPS probe for Secure production cookies.
+        # The temporary host directory is private and the container mount is read-only.
+        key.chmod(0o644)
         feature = pair.FEATURES
         server_url, studio_url = "http://127.0.0.1:13000", "http://127.0.0.1:14000"
         password = "Core1!" + secrets.token_hex(16)
         backend = pair.start(stack, "core-server", images["backend"], network, {
             "ASPNETCORE_ENVIRONMENT": "Production",
+            "ASPNETCORE_URLS": "http://+:8080;https://+:8443",
+            "ASPNETCORE_Kestrel__Certificates__Default__Path": f"{smoke.SMOKE_TLS_DIRECTORY}/cert.pem",
+            "ASPNETCORE_Kestrel__Certificates__Default__KeyPath": f"{smoke.SMOKE_TLS_DIRECTORY}/key.pem",
+            "ELSA_PROFILE_SMOKE_HTTPS": "1",
             "Cors__AllowedOrigins__0": studio_url,
             f"{feature}FoundationIdentityAspNetCoreIdentity__AllowedReturnUrlOrigins__0": studio_url,
             f"{feature}FoundationIdentityAspNetCoreIdentityEntityFrameworkCore__SeedAdminPassword": password,
@@ -269,7 +282,8 @@ def qualify(candidate, foundation, build, evidence):
             f"{feature}FoundationIdentityOpenIddict__EncryptionKey": secrets.token_hex(32),
             f"{feature}WorkflowsRuntimeArtifactsEntityFrameworkCorePersistence__RecoveryContinuationSigningKey": secrets.token_hex(32),
             "Logging__LogLevel__Microsoft.EntityFrameworkCore.Database.Command": "Warning",
-        }, temporary, mounts=(f"type=volume,source={volume},target=/app/data",))
+        }, temporary, mounts=(f"type=volume,source={volume},target=/app/data",
+                             f"type=bind,source={tls},target={smoke.SMOKE_TLS_DIRECTORY},readonly"))
         studio = pair.start(stack, "core-studio", images["studio"], network, {
             "ASPNETCORE_ENVIRONMENT": "Production",
             "Studio__BackendBaseUrl": server_url,
