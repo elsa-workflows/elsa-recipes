@@ -1,0 +1,437 @@
+{
+  "Elsa.Activities.Contracts.dll": {
+    "package": "Elsa.Activities.Contracts",
+    "entry": "lib/net10.0/Elsa.Activities.Contracts.dll",
+    "sha256": "8fa3cd819a75e9bd303a2f04addb1efe4b9e9425f77c087725c72a746c8ee014"
+  },
+  "Elsa.Activities.ControlFlow.dll": {
+    "package": "Elsa.Activities.ControlFlow",
+    "entry": "lib/net10.0/Elsa.Activities.ControlFlow.dll",
+    "sha256": "29d22eb42fcd36919d87de8d7c1866718b7c03a8f216b3bbf884c5013e158598"
+  },
+  "Elsa.Activities.Design.Api.dll": {
+    "package": "Elsa.Activities.Design.Api",
+    "entry": "lib/net10.0/Elsa.Activities.Design.Api.dll",
+    "sha256": "3f0c26fff4a22cd9a87f961a2b620577bf952ac869651110fa4ce2a0a1c5bef1"
+  },
+  "Elsa.Activities.Design.Core.dll": {
+    "package": "Elsa.Activities.Design.Core",
+    "entry": "lib/net10.0/Elsa.Activities.Design.Core.dll",
+    "sha256": "663d1c31ff2310007fe517c91edcc2a2907729599cc0bc714081d7fc10496939"
+  },
+  "Elsa.Activities.Design.Persistence.Core.dll": {
+    "package": "Elsa.Activities.Design.Persistence.Core",
+    "entry": "lib/net10.0/Elsa.Activities.Design.Persistence.Core.dll",
+    "sha256": "2c18b4cfa2e1cfa08f6d69a1df0e481703b328aabd807a6add1266c8ea6009d4"
+  },
+  "Elsa.Activities.Design.Persistence.EntityFrameworkCore.dll": {
+    "package": "Elsa.Activities.Design.Persistence.EntityFrameworkCore",
+    "entry": "lib/net10.0/Elsa.Activities.Design.Persistence.EntityFrameworkCore.dll",
+    "sha256": "c65d8bb85f0bb33bc4acb4421bb77325615c2cb7fd583100c2524076a2c2de57"
+  },
+  "Elsa.Activities.Design.Reconciliation.dll": {
+    "package": "Elsa.Activities.Design.Reconciliation",
+    "entry": "lib/net10.0/Elsa.Activities.Design.Reconciliation.dll",
+    "sha256": "41e984a0ec26b5585ac4fc5398192fb706a2dfabb1a8026e03584c97bc836607"
+  },
+  "Elsa.Activities.Design.Reconciliation.Clr.dll": {
+    "package": "Elsa.Activities.Design.Reconciliation.Clr",
+    "entry": "lib/net10.0/Elsa.Activities.Design.Reconciliation.Clr.dll",
+    "sha256": "320dc8791ed45b756f3ae899a7640ac0b18ba4c94d0d7ae035d7782b130203f2"
+  },
+  "Elsa.Activities.Flowchart.dll": {
+    "package": "Elsa.Activities.Flowchart",
+    "entry": "lib/net10.0/Elsa.Activities.Flowchart.dll",
+    "sha256": "22015dd39081f3ab3d7603c90cb90b3dfd642c11f274cf48d282ad1422a2c999"
+  },
+  "Elsa.Activities.Graph.Design.dll": {
+    "package": "Elsa.Activities.Graph.Design",
+    "entry": "lib/net10.0/Elsa.Activities.Graph.Design.dll",
+    "sha256": "1e64546bd6411a7114686ce0c2c2926f13c0c51170ac40242f69f1c5f980963b"
+  },
+  "Elsa.Activities.Graph.Runtime.dll": {
+    "package": "Elsa.Activities.Graph.Runtime",
+    "entry": "lib/net10.0/Elsa.Activities.Graph.Runtime.dll",
+    "sha256": "c1c3852d7b198dab068333b4ed6c0679c916cda8001ed980c41eeab0ac31c61f"
+  },
+  "Elsa.Activities.Primitives.dll": {
+    "package": "Elsa.Activities.Primitives",
+    "entry": "lib/net10.0/Elsa.Activities.Primitives.dll",
+    "sha256": "a04314b6cc495ed21d8a6b4f7a95b9f8bb6815b536813a80e223394635ac2d51"
+  },
+  "Elsa.Activities.Runtime.Core.dll": {
+    "package": "Elsa.Activities.Runtime.Core",
+    "entry": "lib/net10.0/Elsa.Activities.Runtime.Core.dll",
+    "sha256": "a1aaa47786ce4ecfb067049c234b0ffcd50c964e750106ca803463a4af6830f7"
+  },
+  "Elsa.Activities.Runtime.Hosting.dll": {
+    "package": "Elsa.Activities.Runtime.Hosting",
+    "entry": "lib/net10.0/Elsa.Activities.Runtime.Hosting.dll",
+    "sha256": "8c1ca0435db8d57d42c79dfbb84e694a2dde54b0fdc7c07e49539a5cafdead7e"
+  },
+  "Elsa.Activities.Scheduling.dll": {
+    "package": "Elsa.Activities.Scheduling",
+    "entry": "lib/net10.0/Elsa.Activities.Scheduling.dll",
+    "sha256": "91911acf3ff5f10dd950a01b5cde1fa1ff3d2332c6e669021560456f7b00a410"
+  },
+  "Elsa.Activities.Scripting.dll": {
+    "package": "Elsa.Activities.Scripting",
+    "entry": "lib/net10.0/Elsa.Activities.Scripting.dll",
+    "sha256": "e30b89ac2ca0be0fb51f3b4fba3e0fb1ae02981673c730abb218a5e33c7d7c10"
+  },
+  "Elsa.Activities.Sequence.dll": {
+    "package": "Elsa.Activities.Sequence",
+    "entry": "lib/net10.0/Elsa.Activities.Sequence.dll",
+    "sha256": "9aef6da9f0aaeea3ca195796f041a2fe16ad554eea5ad3c5a75c3614b1b24dcc"
+  },
+  "Kernel.Durable.dll": {
+    "package": "Elsa.ActorFoundation.BuiltIn.Durable",
+    "entry": "lib/net10.0/Kernel.Durable.dll",
+    "sha256": "4d815989445dbe6d448e74a3f6bece7e896f5a71a44236340128b62b2ec1a9dc"
+  },
+  "Kernel.Runtime.Hosting.dll": {
+    "package": "Elsa.ActorFoundation.BuiltIn.Hosting",
+    "entry": "lib/net10.0/Kernel.Runtime.Hosting.dll",
+    "sha256": "8b1ab247ebe600cfecffa585296830265c5d454dfa08741ac536e3d17da431cc"
+  },
+  "Kernel.Foundation.Postgres.dll": {
+    "package": "Elsa.ActorFoundation.BuiltIn.PostgreSql",
+    "entry": "lib/net10.0/Kernel.Foundation.Postgres.dll",
+    "sha256": "8329fd85c1a409d0ec4a39c02dfb6bc2eef15bccacca5b6e0f68e2f9f334ebb2"
+  },
+  "Kernel.Runtime.dll": {
+    "package": "Elsa.ActorFoundation.BuiltIn.Runtime",
+    "entry": "lib/net10.0/Kernel.Runtime.dll",
+    "sha256": "f98d5cabf96dedc2e94bd680cb4ec5e7f1d4743b7d005638d6460463585727a9"
+  },
+  "Kernel.Foundation.Sqlite.dll": {
+    "package": "Elsa.ActorFoundation.BuiltIn.Sqlite",
+    "entry": "lib/net10.0/Kernel.Foundation.Sqlite.dll",
+    "sha256": "1f0376853a4fca225e015487ae62f63edbb3adaaa6a1bd6a8819bb74acabf85e"
+  },
+  "Kernel.EntityFramework.dll": {
+    "package": "Elsa.ActorFoundation.BuiltIn.Store.EntityFrameworkCore",
+    "entry": "lib/net10.0/Kernel.EntityFramework.dll",
+    "sha256": "bab360d710b34896ba2db756b3aa941fee3d65df05cc1f9fac6fd221c809da0c"
+  },
+  "Elsa.ActorFoundation.Contracts.dll": {
+    "package": "Elsa.ActorFoundation.Contracts",
+    "entry": "lib/net10.0/Elsa.ActorFoundation.Contracts.dll",
+    "sha256": "f1fcf26acf37bf9c523ff219803a21b54da6630c429cd105761a2a7243e5559b"
+  },
+  "Elsa.ActorFoundation.Hosting.dll": {
+    "package": "Elsa.ActorFoundation.Hosting",
+    "entry": "lib/net10.0/Elsa.ActorFoundation.Hosting.dll",
+    "sha256": "9615790f84fb5bfcdbc57edba69d181ca6651d982142671af9000b17c749c258"
+  },
+  "Elsa.ActorFoundation.Model.Contracts.dll": {
+    "package": "Elsa.ActorFoundation.Model.Contracts",
+    "entry": "lib/net10.0/Elsa.ActorFoundation.Model.Contracts.dll",
+    "sha256": "0149c27626c504e09b37166662ad6ec35bf6f704f9c4ec697797f0d3c61d90a5"
+  },
+  "Elsa.Api.AspNetCore.dll": {
+    "package": "Elsa.Api.AspNetCore",
+    "entry": "lib/net10.0/Elsa.Api.AspNetCore.dll",
+    "sha256": "4fb22c95b0305b95dd227986987ba20ce2e0ea2d7c83bd764af3becde8901ba4"
+  },
+  "Elsa.Api.Capabilities.dll": {
+    "package": "Elsa.Api.Capabilities",
+    "entry": "lib/net10.0/Elsa.Api.Capabilities.dll",
+    "sha256": "fd5c47fa37240f52785e6f5e319014fadd0fff5a0865b8cb9c69983043cf91ff"
+  },
+  "Elsa.Api.Capabilities.Core.dll": {
+    "package": "Elsa.Api.Capabilities.Core",
+    "entry": "lib/net10.0/Elsa.Api.Capabilities.Core.dll",
+    "sha256": "28cbcdfb0d8aaa341f94a0077409aea89f08f4da3e0a0b0e5edaf2d0ddfd8788"
+  },
+  "Elsa.Caching.Memory.dll": {
+    "package": "Elsa.Caching.Memory",
+    "entry": "lib/net10.0/Elsa.Caching.Memory.dll",
+    "sha256": "ceef34da3f4b688919807cf9987cb713d43e7def700cc63306ec07e79b2c0a4d"
+  },
+  "Elsa.Events.dll": {
+    "package": "Elsa.Events",
+    "entry": "lib/net10.0/Elsa.Events.dll",
+    "sha256": "618d0553af1e19b797e7dedac38bc3aa5af9949f8bf9c798b827dc51bbae4c5e"
+  },
+  "Elsa.Events.Strategies.dll": {
+    "package": "Elsa.Events.Strategies",
+    "entry": "lib/net10.0/Elsa.Events.Strategies.dll",
+    "sha256": "49140d588ef06464de76a228f3789485a060696c24f2afe9430e045b9ea92542"
+  },
+  "Elsa.Expressions.dll": {
+    "package": "Elsa.Expressions",
+    "entry": "lib/net10.0/Elsa.Expressions.dll",
+    "sha256": "da450d7a1cdd170f26b659f29ba71354a55c9ecfd4db35cd05543ac0d4bc6386"
+  },
+  "Elsa.Expressions.Api.dll": {
+    "package": "Elsa.Expressions.Api",
+    "entry": "lib/net10.0/Elsa.Expressions.Api.dll",
+    "sha256": "3f0ea531d6377f417bce60a74e61d27245ad93e8d43531b3e078daa836bfd5a9"
+  },
+  "Elsa.Expressions.JavaScript.dll": {
+    "package": "Elsa.Expressions.JavaScript",
+    "entry": "lib/net10.0/Elsa.Expressions.JavaScript.dll",
+    "sha256": "43a5ebb0a4d4d0922132df1643f14ab00de31baf4ac09c73fd322ebd9a7c6e03"
+  },
+  "Elsa.Expressions.JavaScript.Core.dll": {
+    "package": "Elsa.Expressions.JavaScript.Core",
+    "entry": "lib/net10.0/Elsa.Expressions.JavaScript.Core.dll",
+    "sha256": "90756ce8900ae733fe9f4babe0cad6cb6d952ed615fe5393e3df7b5c02d44ff4"
+  },
+  "Elsa.Expressions.JavaScript.Jint.dll": {
+    "package": "Elsa.Expressions.JavaScript.Jint",
+    "entry": "lib/net10.0/Elsa.Expressions.JavaScript.Jint.dll",
+    "sha256": "18163f70f259f9d6a3da256c073d43c29dbd0dd6b7a51b0eef21b0a5a27e9010"
+  },
+  "Elsa.Expressions.JavaScript.Rendering.Core.dll": {
+    "package": "Elsa.Expressions.JavaScript.Rendering.Core",
+    "entry": "lib/net10.0/Elsa.Expressions.JavaScript.Rendering.Core.dll",
+    "sha256": "f946fc377a9368e8cc54ef9178b763339292385535dd7585b5dc91380e4821fe"
+  },
+  "Elsa.Foundation.Identity.dll": {
+    "package": "Elsa.Foundation.Identity",
+    "entry": "lib/net10.0/Elsa.Foundation.Identity.dll",
+    "sha256": "44bc42a4047dee0ff972e3b47cd9fde775d7041c29039f263d65a2b11ed09340"
+  },
+  "Elsa.Foundation.Identity.Api.dll": {
+    "package": "Elsa.Foundation.Identity.Api",
+    "entry": "lib/net10.0/Elsa.Foundation.Identity.Api.dll",
+    "sha256": "0706e3f0717e09b9571d635d66846d83a224caec408eced555535738b0f6d9fe"
+  },
+  "Elsa.Foundation.Identity.AspNetCoreIdentity.dll": {
+    "package": "Elsa.Foundation.Identity.AspNetCoreIdentity",
+    "entry": "lib/net10.0/Elsa.Foundation.Identity.AspNetCoreIdentity.dll",
+    "sha256": "153587c5bdb35471e5efd339850aebfb36a8a04c39777406b625210ce82fd0fa"
+  },
+  "Elsa.Foundation.Identity.AspNetCoreIdentity.EntityFrameworkCore.dll": {
+    "package": "Elsa.Foundation.Identity.AspNetCoreIdentity.EntityFrameworkCore",
+    "entry": "lib/net10.0/Elsa.Foundation.Identity.AspNetCoreIdentity.EntityFrameworkCore.dll",
+    "sha256": "c2eaf91e8f2db23314b21a42bc368b0546b1417f0ba0d9ddc6aa80c0650b1fa4"
+  },
+  "Elsa.Foundation.Identity.OpenIddict.dll": {
+    "package": "Elsa.Foundation.Identity.OpenIddict",
+    "entry": "lib/net10.0/Elsa.Foundation.Identity.OpenIddict.dll",
+    "sha256": "cbe98ab3903a57b0b1118bb3a82eadba36dbae2434842cff238484d7591bc4d7"
+  },
+  "Elsa.Foundation.Identity.OpenIddict.Behavior.dll": {
+    "package": "Elsa.Foundation.Identity.OpenIddict.Behavior",
+    "entry": "lib/net10.0/Elsa.Foundation.Identity.OpenIddict.Behavior.dll",
+    "sha256": "0bf07fa61cb6c33e3a75c87a9ad04ef27d39dd2dee35c65861b1c5cc21e42f27"
+  },
+  "Elsa.Foundation.Identity.Persistence.EntityFrameworkCore.dll": {
+    "package": "Elsa.Foundation.Identity.Persistence.EntityFrameworkCore",
+    "entry": "lib/net10.0/Elsa.Foundation.Identity.Persistence.EntityFrameworkCore.dll",
+    "sha256": "534405a3cb5c76b521a269cfcc702cf9b25f7247e0f67de184751a06e7920212"
+  },
+  "Elsa.Locking.FileSystem.dll": {
+    "package": "Elsa.Locking.FileSystem",
+    "entry": "lib/net10.0/Elsa.Locking.FileSystem.dll",
+    "sha256": "347935a244653a248e3aff29f915b051b32d6a1c9f83f241bf0288797205ab9f"
+  },
+  "Elsa.Mediator.dll": {
+    "package": "Elsa.Mediator",
+    "entry": "lib/net10.0/Elsa.Mediator.dll",
+    "sha256": "27a16056ded428a3bf07d06591706e88489554239d40a634d1f9a80005a29b68"
+  },
+  "Elsa.Primitives.Hosting.dll": {
+    "package": "Elsa.Primitives.Hosting",
+    "entry": "lib/net10.0/Elsa.Primitives.Hosting.dll",
+    "sha256": "f0d7d5d98c10dec4f91ee94345182a47990d72a9af11b32b97b35ca978a69e4b"
+  },
+  "Elsa.Serialization.SystemText.dll": {
+    "package": "Elsa.Serialization.SystemText",
+    "entry": "lib/net10.0/Elsa.Serialization.SystemText.dll",
+    "sha256": "e6c8c7c01a61cd7add5230c33539a6e93f0e3d2482f4f2c7e24562989bf259f2"
+  },
+  "Elsa.Tasks.dll": {
+    "package": "Elsa.Tasks",
+    "entry": "lib/net10.0/Elsa.Tasks.dll",
+    "sha256": "86fdf3d489720249371f53291af9eba2cbe77572fac3e57e2aaea4ff6ab03c91"
+  },
+  "Elsa.Tasks.Schedules.dll": {
+    "package": "Elsa.Tasks.Schedules",
+    "entry": "lib/net10.0/Elsa.Tasks.Schedules.dll",
+    "sha256": "4c90ed372932bc1896a63080fee3063be4cbd61d5afd0ca20631666e6fef9b09"
+  },
+  "Elsa.Workflows.Design.Api.dll": {
+    "package": "Elsa.Workflows.Design.Api",
+    "entry": "lib/net10.0/Elsa.Workflows.Design.Api.dll",
+    "sha256": "9f2c8a961598c0081dfb578bf5968b3b37a673fc46f4d6e938a2c2ad364dcaba"
+  },
+  "Elsa.Workflows.Design.Core.dll": {
+    "package": "Elsa.Workflows.Design.Core",
+    "entry": "lib/net10.0/Elsa.Workflows.Design.Core.dll",
+    "sha256": "607474d59bfdd9d2e69dd7834433e5fbcb2ad1df2028e177f45a6c789bdedb36"
+  },
+  "Elsa.Workflows.Design.JavaScript.dll": {
+    "package": "Elsa.Workflows.Design.JavaScript",
+    "entry": "lib/net10.0/Elsa.Workflows.Design.JavaScript.dll",
+    "sha256": "22a4e4521c0af2ae3dca4dcc9c8e8755212dff1ffebe4defd78ce1e67232308c"
+  },
+  "Elsa.Workflows.Design.Persistence.Core.dll": {
+    "package": "Elsa.Workflows.Design.Persistence.Core",
+    "entry": "lib/net10.0/Elsa.Workflows.Design.Persistence.Core.dll",
+    "sha256": "8cf3b8f815d0b5637a0dd85f0738c94d729a1b7ea3aba6b441803c42aa99be5e"
+  },
+  "Elsa.Workflows.Design.Persistence.EntityFrameworkCore.dll": {
+    "package": "Elsa.Workflows.Design.Persistence.EntityFrameworkCore",
+    "entry": "lib/net10.0/Elsa.Workflows.Design.Persistence.EntityFrameworkCore.dll",
+    "sha256": "760571e691b2314c20525916eec37743d86a1d03f3db9fe76c9e386fe091d6e9"
+  },
+  "Elsa.Workflows.Design.Validations.dll": {
+    "package": "Elsa.Workflows.Design.Validations",
+    "entry": "lib/net10.0/Elsa.Workflows.Design.Validations.dll",
+    "sha256": "34b1ef15723e6000d95041c6ca57ffad27a07a70d18e74d75b958906eee1deeb"
+  },
+  "Elsa.Workflows.Design.Validations.Core.dll": {
+    "package": "Elsa.Workflows.Design.Validations.Core",
+    "entry": "lib/net10.0/Elsa.Workflows.Design.Validations.Core.dll",
+    "sha256": "a4abd7ed1ec16d38a53a9f51ed56bf8e840ce34854b9559480a25af4e68a52cf"
+  },
+  "Elsa.Workflows.Publishing.dll": {
+    "package": "Elsa.Workflows.Publishing",
+    "entry": "lib/net10.0/Elsa.Workflows.Publishing.dll",
+    "sha256": "a07a6945870feae53543b79bbaf7b08d13abad789446b43cc742002b0e2f10e0"
+  },
+  "Elsa.Workflows.Publishing.Api.dll": {
+    "package": "Elsa.Workflows.Publishing.Api",
+    "entry": "lib/net10.0/Elsa.Workflows.Publishing.Api.dll",
+    "sha256": "bd5d4233604bb4d5d4787e3f4098bf3b3bc6902007d477fcb8c4fa08be823b9c"
+  },
+  "Elsa.Workflows.Publishing.Core.dll": {
+    "package": "Elsa.Workflows.Publishing.Core",
+    "entry": "lib/net10.0/Elsa.Workflows.Publishing.Core.dll",
+    "sha256": "c0f8b96f0ce0d896512c0f564901e570f393d2b43d580bf3e393a684e19503ab"
+  },
+  "Elsa.Workflows.Publishing.Persistence.EntityFrameworkCore.dll": {
+    "package": "Elsa.Workflows.Publishing.Persistence.EntityFrameworkCore",
+    "entry": "lib/net10.0/Elsa.Workflows.Publishing.Persistence.EntityFrameworkCore.dll",
+    "sha256": "fc94819774eb203dcdd3592991331f9bee636c3759fcaaf2491ca11336b55b40"
+  },
+  "Elsa.Workflows.Publishing.Releases.Capture.Core.dll": {
+    "package": "Elsa.Workflows.Publishing.Releases.Capture.Core",
+    "entry": "lib/net10.0/Elsa.Workflows.Publishing.Releases.Capture.Core.dll",
+    "sha256": "ff793f3cd768a4a48f2d94b53c6662d50b90d0dc258ba30c0c6e5bedd10071e9"
+  },
+  "Elsa.Workflows.Publishing.Releases.Core.dll": {
+    "package": "Elsa.Workflows.Publishing.Releases.Core",
+    "entry": "lib/net10.0/Elsa.Workflows.Publishing.Releases.Core.dll",
+    "sha256": "b891354b100550cb8b12c300cf8ba557f8255ba3d765f4622d2079529c53a62e"
+  },
+  "Elsa.Workflows.Publishing.Releases.Runtime.Core.dll": {
+    "package": "Elsa.Workflows.Publishing.Releases.Runtime.Core",
+    "entry": "lib/net10.0/Elsa.Workflows.Publishing.Releases.Runtime.Core.dll",
+    "sha256": "3bc33c68d49886ccd538b954569ad487956ca9f063869350d0c6c8082651eb9d"
+  },
+  "Elsa.Workflows.Runtime.Api.Http.dll": {
+    "package": "Elsa.Workflows.Runtime.Api.Http",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.Api.Http.dll",
+    "sha256": "1a7e7eeacfb6b420914f884a6c4f114fc0348f8af98753af6fd3ee8ec93826e8"
+  },
+  "Elsa.Workflows.Runtime.Api.StandaloneTriggers.dll": {
+    "package": "Elsa.Workflows.Runtime.Api.StandaloneTriggers",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.Api.StandaloneTriggers.dll",
+    "sha256": "0c4f8789d1fb70dd7a1d57c1ec3d6d7ac86ea29acaf9f4f1f99a4afe42d7d2c1"
+  },
+  "Elsa.Workflows.Runtime.Core.dll": {
+    "package": "Elsa.Workflows.Runtime.Core",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.Core.dll",
+    "sha256": "e16869867fb1d0f7904ad30c00a01389cfba60027e7d785ec9a54198160a1534"
+  },
+  "Kernel.Graph.dll": {
+    "package": "Elsa.Workflows.Runtime.Graph",
+    "entry": "lib/net10.0/Kernel.Graph.dll",
+    "sha256": "8053127166043834c76acddb6cb1262ce791c568f4274fffea4b953a8af540a3"
+  },
+  "Elsa.Workflows.Runtime.Inspection.Core.dll": {
+    "package": "Elsa.Workflows.Runtime.Inspection.Core",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.Inspection.Core.dll",
+    "sha256": "129ae4b5ba32567efd1fecbb2b9c69792809e12195adeff6d884eb9f23c37202"
+  },
+  "Elsa.Workflows.Runtime.JavaScript.dll": {
+    "package": "Elsa.Workflows.Runtime.JavaScript",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.JavaScript.dll",
+    "sha256": "d16f2fd72efc0f8b3957f4a8e2f4b686e4e3d4c445f3f040c538b2cfb230a4dc"
+  },
+  "Elsa.Workflows.Runtime.KernelApi.dll": {
+    "package": "Elsa.Workflows.Runtime.KernelApi",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.KernelApi.dll",
+    "sha256": "ca1438c87488cedc412e7d324e9732af9702abc4c1861214b67aa64b51a4408d"
+  },
+  "Elsa.Workflows.Runtime.KernelHost.dll": {
+    "package": "Elsa.Workflows.Runtime.KernelHost",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.KernelHost.dll",
+    "sha256": "ea784a0ac532b903a91cbd91ecd70f31abd39fc31572f5de8c833fc08e04d525"
+  },
+  "Elsa.Workflows.Runtime.KernelHosting.dll": {
+    "package": "Elsa.Workflows.Runtime.KernelHosting",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.KernelHosting.dll",
+    "sha256": "8ea5c9fc3bf353407f626f930d89904c35825a0cfe39fa8022d5a084e5167b90"
+  },
+  "Elsa.Workflows.Runtime.KernelInProcessHosting.dll": {
+    "package": "Elsa.Workflows.Runtime.KernelInProcessHosting",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.KernelInProcessHosting.dll",
+    "sha256": "07d75821a1675e1fb39ac3c909294630a8d1cb1275d979a8247cc1fc5b26b073"
+  },
+  "Kernel.Native.Activities.dll": {
+    "package": "Elsa.Workflows.Runtime.Native.Activities",
+    "entry": "lib/net10.0/Kernel.Native.Activities.dll",
+    "sha256": "a9f7c9e049ae102ab28181d0754fc6bc2f0e9d5bd770bc35b0d94d09c67e01cb"
+  },
+  "Kernel.Native.dll": {
+    "package": "Elsa.Workflows.Runtime.Native.Model",
+    "entry": "lib/net10.0/Kernel.Native.dll",
+    "sha256": "fa5d055eff55b8aa410686e8954d412d57f87bceebe10467fda1dcc2973e11f2"
+  },
+  "Elsa.Workflows.Runtime.Persistence.dll": {
+    "package": "Elsa.Workflows.Runtime.Persistence",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.Persistence.dll",
+    "sha256": "b8d9688541725e02562d9195640b6a4997f5ba1dd9ac80c7b224a8e40cd8141b"
+  },
+  "Elsa.Workflows.Runtime.Persistence.Artifacts.EntityFrameworkCore.dll": {
+    "package": "Elsa.Workflows.Runtime.Persistence.Artifacts.EntityFrameworkCore",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.Persistence.Artifacts.EntityFrameworkCore.dll",
+    "sha256": "7985212e9d8166ad8587a1498fd6974a7af6da2fcaaea4717fbf50d075cb3114"
+  },
+  "Elsa.Workflows.Runtime.Persistence.Schema.EntityFrameworkCore.dll": {
+    "package": "Elsa.Workflows.Runtime.Persistence.Schema.EntityFrameworkCore",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.Persistence.Schema.EntityFrameworkCore.dll",
+    "sha256": "1713a5522dcc887f5a2c32964307005a1ceac52b1ada3e7dcff436c13347c2e0"
+  },
+  "Elsa.Workflows.Runtime.Persistence.Standalone.EntityFrameworkCore.dll": {
+    "package": "Elsa.Workflows.Runtime.Persistence.Standalone.EntityFrameworkCore",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.Persistence.Standalone.EntityFrameworkCore.dll",
+    "sha256": "e041141b628770291f0416391f6e9759decab197e8fee0c59bde26893f40d020"
+  },
+  "Elsa.Workflows.Runtime.PreparedSchedules.dll": {
+    "package": "Elsa.Workflows.Runtime.PreparedSchedules",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.PreparedSchedules.dll",
+    "sha256": "fbebbae9ae2e008f55a2541eda41a49f8cb359b95062de9a89c780e926db9959"
+  },
+  "Elsa.Workflows.Runtime.Publications.dll": {
+    "package": "Elsa.Workflows.Runtime.Publications",
+    "entry": "lib/net10.0/Elsa.Workflows.Runtime.Publications.dll",
+    "sha256": "6ae9fd15b6661b8a1ccaf655353220b334b3c1c0ea73138d2729301572cb885c"
+  },
+  "Kernel.WorkflowActor.dll": {
+    "package": "Elsa.Workflows.Runtime.WorkflowActor",
+    "entry": "lib/net10.0/Kernel.WorkflowActor.dll",
+    "sha256": "c61fec90f116a82577ce53e491b43d6fe4f3a5c7183480de33d7632c700ddc81"
+  },
+  "Microsoft.EntityFrameworkCore.SqlServer.dll": {
+    "package": "Microsoft.EntityFrameworkCore.SqlServer",
+    "entry": "lib/net10.0/Microsoft.EntityFrameworkCore.SqlServer.dll",
+    "sha256": "08720d3096322c50b2e79cc34a701223317bf1b249cf36444ec2ed995c5f77f1"
+  },
+  "MySql.EntityFrameworkCore.dll": {
+    "package": "MySql.EntityFrameworkCore",
+    "entry": "lib/net10.0/MySql.EntityFrameworkCore.dll",
+    "sha256": "045ad7df78d77c3090c02e0702921ec7bcb1dd083ed1a32e4c78b8dcbdf857e2"
+  },
+  "Npgsql.EntityFrameworkCore.PostgreSQL.dll": {
+    "package": "Npgsql.EntityFrameworkCore.PostgreSQL",
+    "entry": "lib/net10.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll",
+    "sha256": "0b8ca4484e12f1cd119fc6b4711015ba6ce2364f9890504f6f4f13036c2075bf"
+  }
+}
