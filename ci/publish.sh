@@ -107,12 +107,16 @@ while read -r role; do
     done < "$scratch/targets.tsv"
     regctl index create "$ref" "${refs[@]}" >&2
     regctl manifest get "$ref" --format raw-body > "$scratch/index.json"
-    python3 - "$scratch/targets.tsv" "$scratch/index.json" "$role" <<'PY'
+    index_digest=$(regctl manifest digest "$ref")
+    python3 - "$scratch/targets.tsv" "$scratch/index.json" "$role" "$index_digest" <<'PY'
+import hashlib
 import json
 from pathlib import Path
 import sys
 
-table, index, role = sys.argv[1:]
+table, index, role, digest = sys.argv[1:]
+if digest != "sha256:" + hashlib.sha256(Path(index).read_bytes()).hexdigest():
+    raise SystemExit(f"Registry digest does not match the verified {role} index.")
 expected = {
     (f"linux/{arch}", digest)
     for row in Path(table).read_text().splitlines()
@@ -127,5 +131,5 @@ actual = {
 if actual != expected or len(descriptors) != len(expected):
     raise SystemExit(f"Registry index does not match the two {role} manifests.")
 PY
-    printf '%s\t%s\n' "$ref" "$(regctl manifest digest "$ref")"
+    printf '%s\t%s\n' "$ref" "$index_digest"
 done < "$scratch/roles.txt"

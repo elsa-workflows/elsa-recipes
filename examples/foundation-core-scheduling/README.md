@@ -20,7 +20,7 @@ cat > "$tool_config" <<'XML'
 <configuration>
   <packageSources>
     <clear />
-    <add key="rivetline" value="https://f.feedz.io/valence-works/rivetline/nuget/index.json" />
+    <add key="rivetline" value="https://api.nuget.org/v3/index.json" />
   </packageSources>
 </configuration>
 XML

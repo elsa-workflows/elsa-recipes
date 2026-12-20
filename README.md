@@ -12,7 +12,7 @@ The workflow builds each image for Linux AMD64 and ARM64. Core and Essentials us
 
 ## Build locally
 
-Install the .NET SDK in [global.json](global.json), Docker with Buildx, and Python 3. The script restores the repository's pinned Rivetline CLI from its public Feedz preview feed and creates a disposable Buildx builder.
+Install the .NET SDK in [global.json](global.json), Docker with Buildx, and Python 3. The script restores the repository's pinned Rivetline CLI 1.0.0 from NuGet.org and creates a disposable Buildx builder.
 
 ```bash
 git clone https://github.com/elsa-workflows/elsa-recipes.git
@@ -33,7 +33,9 @@ Open `build-receipt.json` in the output directory for each target's archive, pla
 
 ## Publish from GitHub Actions
 
-Create the target [Docker Hub repository](https://hub.docker.com/r/elsaworkflows/elsa-recipes) and configure `DOCKERHUB_USERNAME` as a [repository variable](https://github.com/elsa-workflows/elsa-recipes/settings/variables/actions) and `DOCKERHUB_TOKEN` as a [repository secret](https://github.com/elsa-workflows/elsa-recipes/settings/secrets/actions). Use a token with write access to the target repository. Builds run on pull requests, pushes to `main` and manual dispatch. The publish jobs run only from the canonical repository's `main` when the Docker Hub username is configured.
+On pushes or manual runs from the canonical repository’s `main`, the workflow publishes Hello, Core and Essentials to [elsaworkflows/elsa-recipe-images](https://hub.docker.com/r/elsaworkflows/elsa-recipe-images). The Foundation Core + Scheduling example stays build-only. Pull requests build without Docker Hub credentials.
+
+The publish step uses the organization’s `DOCKER_USERNAME` and `DOCKER_PASSWORD` Actions secrets. The account must have write access to this repository on Docker Hub. A missing credential fails the publish job. Only the publishing step receives these values, and its temporary sign-in directory is removed on exit.
 
 Publication checks the receipt and archive hashes before importing images. It confirms the registry returns the expected manifests for both platforms. Tags include the recipe, role, Git commit, Actions run and attempt, for example `core-server-sha-<commit>-<run>-<attempt>`. A successful workflow uploads a `published-images-<recipe>` artifact with the image references and registry index digests. Use those digests to deploy the same images that CI published.
 
