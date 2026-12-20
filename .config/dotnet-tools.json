@@ -3,7 +3,7 @@
   "isRoot": true,
   "tools": {
     "valenceworks.rivetline.cli": {
-      "version": "0.1.0-preview.ci.1",
+      "version": "1.0.0",
       "commands": ["rivetline"]
     }
   }

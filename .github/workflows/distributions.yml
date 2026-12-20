@@ -81,8 +81,8 @@ jobs:
 
   publish:
     name: Publish ${{ matrix.recipe }} to Docker Hub
-    if: github.repository == 'elsa-workflows/elsa-recipes' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.DOCKERHUB_USERNAME != ''
-    needs: build
+    if: github.repository == 'elsa-workflows/elsa-recipes' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [build, foundation-example]
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     strategy:
@@ -102,11 +102,12 @@ jobs:
       - name: Publish verified OCI indexes
         env:
           RECIPE: ${{ matrix.recipe }}
-          DOCKERHUB_USERNAME: ${{ vars.DOCKERHUB_USERNAME }}
-          DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+          DOCKERHUB_USERNAME: ${{ secrets.DOCKER_USERNAME }}
+          DOCKERHUB_TOKEN: ${{ secrets.DOCKER_PASSWORD }}
         run: |
           set -euo pipefail
-          : "${DOCKERHUB_TOKEN:?Set the DOCKERHUB_TOKEN Actions secret}"
+          : "${DOCKERHUB_USERNAME:?Docker Hub username is unavailable}"
+          : "${DOCKERHUB_TOKEN:?Docker Hub credential is unavailable}"
           export DOCKER_CONFIG
           DOCKER_CONFIG=$(mktemp -d "$RUNNER_TEMP/docker.XXXXXX")
           trap 'rm -rf "$DOCKER_CONFIG"' EXIT

@@ -35,7 +35,7 @@ trap cleanup EXIT
 export DOTNET_CLI_HOME="$scratch/dotnet"
 export NUGET_PACKAGES="$scratch/packages"
 export DOTNET_NOLOGO=1 DOTNET_CLI_TELEMETRY_OPTOUT=1
-export RIVETLINE_TOOL_FEED=${RIVETLINE_TOOL_FEED:-https://f.feedz.io/valence-works/rivetline/nuget/index.json}
+export RIVETLINE_TOOL_FEED=${RIVETLINE_TOOL_FEED:-https://api.nuget.org/v3/index.json}
 python3 - "$scratch/NuGet.Config" <<'PY'
 import os
 import sys
